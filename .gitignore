@@ -1,0 +1,4 @@
+**/componentData/
+node_modules/
+go/antd-extract
+.DS_Store
